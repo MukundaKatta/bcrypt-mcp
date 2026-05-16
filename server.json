@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MukundaKatta/bcrypt",
+  "description": "MCP server: hash and verify passwords with bcrypt \u2014 adjustable cost factor.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/MukundaKatta/bcrypt-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/MukundaKatta/bcrypt-mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mukundakatta/bcrypt-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
